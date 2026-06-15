@@ -1,0 +1,27 @@
+{
+  "keywords": [
+    "环卫", "清扫保洁", "清扫", "保洁",
+    "绿化", "园林", "公厕", "物业",
+    "管护", "养护", "公园", "市容",
+    "垃圾", "清运", "市政"
+  ],
+  "sites": [
+    {"name": "cqggzy-政采招标公告", "url": "https://www.cqggzy.com/trade/014005?categoryNum=014005001"},
+    {"name": "cqggzy-政采结果公告", "url": "https://www.cqggzy.com/trade/014005?categoryNum=014005004"},
+    {"name": "cqggzy-政采变更公告", "url": "https://www.cqggzy.com/trade/014005?categoryNum=014005002"},
+    {"name": "cqggzy-工程招标公告", "url": "https://www.cqggzy.com/trade/014001?categoryNum=014001001"},
+    {"name": "cqggzy-工程结果公示", "url": "https://www.cqggzy.com/trade/014001?categoryNum=014001004"},
+    {"name": "cqggzy-国企采购公告", "url": "https://www.cqggzy.com/trade/014012?categoryNum=014012001"},
+    {"name": "cqggzy-其他采购公告", "url": "https://www.cqggzy.com/trade/014008?categoryNum=014008001"},
+    {"name": "ccgp-政府采购网", "url": "https://www.ccgp-chongqing.gov.cn/"},
+    {"name": "监督网-招标计划", "url": "https://ggzyjyjgj.cq.gov.cn/xmxx/002006/moreinfo_xmxx.html"},
+    {"name": "市政府-公共资源交易", "url": "http://www.cq.gov.cn/zwgk/zfxxgkml/wlzcxx/zbtb/"},
+    {"name": "重庆招标网-聚合", "url": "https://chongqing.ccpc360.com/"},
+    {"name": "重庆公共资源网-聚合", "url": "https://cqggzy.ccpc360.com/"}
+  ],
+  "search_sites": [
+    {"name": "ccgp-百度聚合", "domain": "ccgp-chongqing.gov.cn"},
+    {"name": "竞采云-百度聚合", "domain": "xj.ccgp-chongqing.gov.cn"},
+    {"name": "云平台-百度聚合", "domain": "cqypt.ccgp-chongqing.gov.cn"}
+  ]
+}

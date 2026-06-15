@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+*.log
+seen_bids.json
+scan_log.json
+scan_history.json
+scan_progress.log
+bid_report.html
+schedule.json
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
